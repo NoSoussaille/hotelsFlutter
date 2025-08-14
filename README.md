@@ -1,17 +1,49 @@
-# hotels
+# 🏨 hotelsFlutter
 
-A new Flutter project.
+Une application Flutter de démonstration pour la recherche et l'affichage d’hôtels, avec un sélecteur de dates interactif et un design moderne basé sur **Material Design**.
 
-## Getting Started
+## 📱 Fonctionnalités
+- **Recherche d’hôtels** avec champ de texte et bouton d’action.
+- **Calendrier interactif** pour sélectionner des dates (via `table_calendar`).
+- **Liste d’hôtels** avec :
+  - Photo
+  - Nom et emplacement
+  - Distance du centre
+  - Nombre d’avis et note en étoiles
+  - Prix par nuit
+- **Navigation** entre l’accueil et la page calendrier.
 
-This project is a starting point for a Flutter application.
+## 🛠️ Technologies utilisées
+- **Flutter** (Framework cross-platform)
+- **Dart** (Langage de programmation)
+- **Google Fonts** (Personnalisation de la typographie)
+- **Table Calendar** (Sélection de dates)
+- **Material Design** pour les composants UI
 
-A few resources to get you started if this is your first Flutter project:
+## 📂 Structure du projet
+```
+lib/
+ ├── main.dart           # Point d'entrée de l'application
+ ├── calendar.dart       # Page calendrier
+ ├── widgets/            # (Optionnel) Composants réutilisables
+images/                  # Images des hôtels
+pubspec.yaml             # Dépendances et configuration du projet
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🚀 Installation et exécution
+1. **Cloner le projet**
+   ```bash
+   git clone https://github.com/USERNAME/hotelsFlutter.git
+   cd hotelsFlutter
+   ```
+2. **Installer les dépendances**
+   ```bash
+   flutter pub get
+   ```
+3. **Lancer l’application**
+   ```bash
+   flutter run
+   ```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# hotelsFlutter
+## 📜 Licence
+Ce projet est libre d’utilisation à des fins éducatives.
